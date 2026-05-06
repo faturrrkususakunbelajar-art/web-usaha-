@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigiBites | Digital & Food Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Digi<span>Bites</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+            </ul>
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-basket"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Solusi Digital, Rasa Lokal.</h1>
+            <p>Pesan makanan favoritmu sekaligus konsultasi kebutuhan digital bisnismu di satu tempat.</p>
+            <a href="#menu" class="btn-main">Pesan Sekarang</a>
+        </div>
+    </section>
+
+    <section id="menu" class="products">
+        <h2 class="section-title">Menu Unggulan</h2>
+        <div class="product-grid" id="product-list">
+            </div>
+    </section>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="toggleCart()">&times;</span>
+            <h2>Keranjang Anda</h2>
+            <div id="cart-items">
+                <p>Keranjang kosong.</p>
+            </div>
+            <div class="cart-total">
+                <strong>Total: Rp <span id="total-price">0</span></strong>
+            </div>
+            <button class="btn-checkout" onclick="checkout()">Checkout via WhatsApp</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 DigiBites Agency & Co. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
